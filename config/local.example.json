@@ -1,0 +1,24 @@
+
+{
+  "DB_HOST": "localhost",
+  "DB_NAME": "clinic_telehealth",
+  "DB_USER": "root",
+  "DB_PASS": "",
+  "MAIL_ENABLED": "0",
+  "SMTP_HOST": "smtp.gmail.com",
+  "SMTP_PORT": "587",
+  "SMTP_USER": "",
+  "SMTP_PASS": "",
+  "SMTP_SECURITY": "tls",
+  "SMTP_TEST_TO": "",
+  "CHAT_SECRET": "",
+  "CHAT_URL": "http://localhost:3001",
+  "CHAT_ORIGIN": "http://localhost",
+  "CHAT_PORT": "3001",
+  "APP_PUBLIC_URL": "http://localhost/clinic_telehealth",
+  "RECORD_KEY": "",
+  "OIDC_CLIENT_ID": "",
+  "OIDC_CLIENT_SECRET": "",
+  "OIDC_ENABLED": "0",
+  "CHAT_ICE_JSON": "[{\"urls\":\"stun:stun.l.google.com:19302\"}]"
+}

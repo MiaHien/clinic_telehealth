@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "(^\.|\.(sql|md|json|lock|log|bak)$|^test_suite\.php$|^router\.php$)">
+    Require all denied
+</FilesMatch>

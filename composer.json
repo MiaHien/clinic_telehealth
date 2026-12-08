@@ -1,0 +1,9 @@
+{
+  "name": "cliniccare/demo",
+  "require": {
+    "php": ">=8.1",
+    "phpmailer/phpmailer": "^6.10",
+    "google/apiclient": "^2.18",
+    "ext-openssl": "*"
+  }
+}

@@ -1,0 +1,31 @@
+# Local configuration
+/config/local.json
+.env
+.env.*
+!.env.example
+
+# PHP dependencies
+/vendor/
+
+# Node.js dependencies
+node_modules/
+
+# macOS and Windows
+.DS_Store
+__MACOSX/
+._*
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Archives
+*.zip
+*.rar
+
