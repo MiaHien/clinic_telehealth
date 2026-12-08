@@ -49,7 +49,6 @@ clinic_telehealth/
 ├── config/                # Cấu hình và kết nối database
 ├── includes/              # Xác thực, tiện ích, mã hóa
 ├── scripts/               # Mã hóa dữ liệu, worker email
-├── migrations/            # Migration từ V5 (tùy chọn)
 ├── database.sql           # Database và dữ liệu mẫu
 ├── composer.json
 ├── test_suite.php
